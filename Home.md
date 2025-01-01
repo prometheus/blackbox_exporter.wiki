@@ -14,5 +14,5 @@ There are more people available to potentially respond to your request and the w
 
 ## Security
 
-See https://github.com/prometheus/blackbox_exporter/blob/master/SECURITY.md
+See [SECURITY.md](https://github.com/prometheus/blackbox_exporter/blob/master/SECURITY.md)
 
