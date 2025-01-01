@@ -11,3 +11,8 @@ Examples for config can be found in [example.yml](https://github.com/prometheus/
 For questions/help/support please use our [community](https://prometheus.io/community/) channels.
 
 There are more people available to potentially respond to your request and the whole community can benefit from the answers provided.
+
+## Security
+
+See https://github.com/prometheus/blackbox_exporter/blob/master/SECURITY.md
+
